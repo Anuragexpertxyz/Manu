@@ -1,68 +1,71 @@
-<!-- Circular Logo with Verified Tick -->
-<div class="logo-wrapper">
-  <div class="logo-ring">
-    <div class="logo-inner">
-      <!-- Apni Logo Image ka URL niche 'src' mein dalein -->
-      <img src="https://via.placeholder.com/200/061423/facc15?text=RWD" alt="Channel Logo" onerror="this.style.display='none'; document.getElementById('fallbackLogo').style.display='flex';">
-      <div id="fallbackLogo" class="logo-fallback" style="display:none;">
-        <span>RWD</span>
-      </div>
-    </div>
+<!-- Circular Logo -->
+<div class="logo-container">
+  <div class="logo-circle">
+    <!-- Apni logo image file lagane ke liye niche src="logo.png" karein -->
+    <img src="logo.png" alt="Rowdy Bhai Logo" onerror="this.style.display='none'; document.getElementById('svgLogo').style.display='block';">
+    
+    <!-- Built-in Crown RWD Fallback SVG (Jab tak aap apni image na lagayein) -->
+    <svg id="svgLogo" style="display:none;" width="105" height="105" viewBox="0 0 120 120" fill="none">
+      <path d="M35 45L42 32L52 41L60 28L68 41L78 32L85 45H35Z" fill="#FACC15"/>
+      <text x="60" y="72" text-anchor="middle" fill="#FACC15" font-family="Poppins, sans-serif" font-weight="800" font-size="28" letter-spacing="1">RWD</text>
+      <path d="M28 82C48 77 72 77 92 82C72 80 48 80 28 82Z" fill="#FFFFFF"/>
+    </svg>
   </div>
-  <div class="verified-badge">
+
+  <div class="verified-tick">
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
       <polyline points="20 6 9 17 4 12"></polyline>
     </svg>
   </div>
 </div>
 
-<!-- Channel Name -->
-<h1 class="channel-title">Rowdy Bhai<sup>TM</sup></h1>
+<!-- Title & Subtitle -->
+<h1 class="title">Rowdy Bhai<sup>TM</sup></h1>
 <div class="subtitle">
   <span>👥 Trusted Subscribers</span>
   <span>•</span>
-  <span class="highlight-green">99% Accuracy</span>
+  <span class="acc">99% Accuracy</span>
 </div>
 
 <!-- 3 Feature Cards -->
-<div class="features-grid">
-  <div class="feature-card">
-    <span class="feature-icon">🏆</span>
-    <div class="feature-title">BACK-2-BACK</div>
-    <div class="feature-sub">Match Pass</div>
+<div class="cards-grid">
+  <div class="card">
+    <span class="card-icon">🏆</span>
+    <div class="card-title">BACK-2-BACK</div>
+    <div class="card-sub">Match Pass</div>
   </div>
-  <div class="feature-card">
-    <span class="feature-icon">💎</span>
-    <div class="feature-title">100% FREE</div>
-    <div class="feature-sub">VIP Entry</div>
+  <div class="card">
+    <span class="card-icon">💎</span>
+    <div class="card-title">100% FREE</div>
+    <div class="card-sub">VIP Entry</div>
   </div>
-  <div class="feature-card">
-    <span class="feature-icon">🛡️</span>
-    <div class="feature-title">TRUSTED</div>
-    <div class="feature-sub">No.1 Brand</div>
+  <div class="card">
+    <span class="card-icon">🛡️</span>
+    <div class="card-title">TRUSTED</div>
+    <div class="card-sub">No.1 Brand</div>
   </div>
 </div>
 
-<!-- Checklist Box -->
-<div class="checklist-box">
-  <div class="check-item">
-    <div class="check-icon">
+<!-- Checklist -->
+<div class="checklist">
+  <div class="check-row">
+    <div class="check-box">
       <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
         <polyline points="20 6 9 17 4 12"></polyline>
       </svg>
     </div>
     <span>Toss + Match + Session Sabse Pehle</span>
   </div>
-  <div class="check-item">
-    <div class="check-icon">
+  <div class="check-row">
+    <div class="check-box">
       <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
         <polyline points="20 6 9 17 4 12"></polyline>
       </svg>
     </div>
     <span>All T20, League & International Matches</span>
   </div>
-  <div class="check-item">
-    <div class="check-icon">
+  <div class="check-row">
+    <div class="check-box">
       <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
         <polyline points="20 6 9 17 4 12"></polyline>
       </svg>
@@ -71,30 +74,32 @@
   </div>
 </div>
 
-<!-- Main Telegram CTA Button -->
-<a href="https://t.me/+YOUR_TELEGRAM_INVITE_LINK" id="joinBtn" class="cta-btn" onclick="trackSubscribe()">
-  <svg class="telegram-svg" viewBox="0 0 24 24">
-    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
-  </svg>
+<!-- CTA Button -->
+<a href="https://t.me/+YOUR_TELEGRAM_INVITE_LINK" class="cta-button" onclick="handleJoin()">
+  <span class="tg-icon-circle">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="#ffffff">
+      <path d="M21.9 4.6c.2-.8-.5-1.5-1.3-1.2L2.8 10.3c-.8.3-.8 1.4 0 1.7l4.5 1.5 1.7 5.3c.2.7 1.1.9 1.6.4l2.5-2.4 4.8 3.5c.6.4 1.5.1 1.7-.7L21.9 4.6zM9.2 13.1l8.4-5.3-6.7 6.5-.3 3.2-1.4-4.4z"/>
+    </svg>
+  </span>
   JOIN FREE TELEGRAM
 </a>
 
-<!-- Credit Text -->
-<div class="credit-text">Ads by Anurag Ads Agency</div>
+<!-- Credit -->
+<div class="credit">Ads by Anurag Ads Agency</div>
 
-<!-- Bottom Urgency Timer Card -->
-<div class="timer-card">
-  <div class="timer-top">
-    <div class="timer-label">
+<!-- Urgency Timer Card -->
+<div class="urgency-card">
+  <div class="urgency-top">
+    <div class="urgency-label">
       <span>⏱️</span> Free Invite Closing In:
     </div>
-    <div class="timer-box" id="countdown">00:30s</div>
+    <div class="timer-pill" id="timerDisplay">00:28s</div>
   </div>
-  <div class="timer-bottom">
-    <div class="fast-joining">
+  <div class="urgency-bottom">
+    <div class="fast-text">
       <span>⚡</span> Fast Joining Active
     </div>
-    <div class="spots-left" id="spotsText">Only 9 Free Spots Left!</div>
+    <div class="spots-text" id="spotsDisplay">Only 8 Free Spots Left!</div>
   </div>
 </div>
 
