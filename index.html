@@ -1,106 +1,241 @@
-<!-- Circular Logo -->
-<div class="logo-container">
-  <div class="logo-circle">
-    <img src="logo.png" alt="Rowdy Bhai Logo" onerror="this.style.display='none'; document.getElementById('svgLogo').style.display='block';" />
-    <svg id="svgLogo" style="display:none;" width="105" height="105" viewBox="0 0 120 120" fill="none">
-      <path d="M35 45L42 32L52 41L60 28L68 41L78 32L85 45H35Z" fill="#FACC15"/>
-      <text x="60" y="72" text-anchor="middle" fill="#FACC15" font-family="Arial, sans-serif" font-weight="800" font-size="28" letter-spacing="1">RWD</text>
-      <path d="M28 82C48 77 72 77 92 82C72 80 48 80 28 82Z" fill="#FFFFFF"/>
-    </svg>
-  </div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1601774765052320');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1601774765052320&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MANU BHAI ™</title>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
 
-  <div class="verified-tick">
-    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
-      <polyline points="20 6 9 17 4 12"></polyline>
-    </svg>
-  </div>
-</div>
+        body {
+            background: radial-gradient(circle at top, #13222e 0%, #080d12 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            color: #ffffff;
+        }
 
-<!-- Title & Subtitle -->
-<h1 class="title">Rowdy Bhai<sup>TM</sup></h1>
-<div class="subtitle">
-  <span>👥 Trusted Subscribers</span>
-  <span>•</span>
-  <span class="acc">99% Accuracy</span>
-</div>
+        /* Card Container */
+        .card {
+            background: rgba(22, 28, 36, 0.75);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 30px 20px;
+            width: 100%;
+            max-width: 380px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+        }
 
-<!-- 3 Feature Cards -->
-<div class="cards-grid">
-  <div class="card">
-    <span class="card-icon">🏆</span>
-    <div class="card-title">BACK-2-BACK</div>
-    <div class="card-sub">Match Pass</div>
-  </div>
-  <div class="card">
-    <span class="card-icon">💎</span>
-    <div class="card-title">100% FREE</div>
-    <div class="card-sub">VIP Entry</div>
-  </div>
-  <div class="card">
-    <span class="card-icon">🛡️</span>
-    <div class="card-title">TRUSTED</div>
-    <div class="card-sub">No.1 Brand</div>
-  </div>
-</div>
+        /* Title */
+        .main-title {
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            margin-bottom: 15px;
+            color: #ffffff;
+            text-transform: uppercase;
+        }
 
-<!-- Checklist -->
-<div class="checklist">
-  <div class="check-row">
-    <div class="check-box">
-      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="20 6 9 17 4 12"></polyline>
-      </svg>
+        /* Yellow Highlight Banner */
+        .yellow-banner {
+            background-color: #e5e600;
+            color: #000000;
+            font-weight: 700;
+            font-size: 13px;
+            padding: 8px 12px;
+            border-radius: 6px;
+            margin-bottom: 25px;
+            display: block;
+            line-height: 1.3;
+        }
+
+        /* Countdown Text */
+        .timer-text {
+            color: #94a3b8;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            letter-spacing: 0.5px;
+        }
+
+        .timer-text span {
+            color: #22c55e;
+            font-weight: 700;
+        }
+
+        /* Main Red/Orange Button Frame */
+        .btn-container {
+            background: linear-gradient(180deg, #992600 0%, #661900 100%);
+            border: 2px solid #ffffff;
+            border-radius: 18px;
+            padding: 18px 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            cursor: pointer;
+            box-shadow: 0 0 20px rgba(34, 197, 94, 0.3); /* Green bottom glow effect as in screenshot */
+            text-decoration: none;
+            margin-bottom: 25px;
+            transition: transform 0.2s;
+        }
+
+        /* Moving Text Effect (Andar-Bahar Zoom Motion) */
+        .moving-text {
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 800;
+            text-transform: uppercase;
+            line-height: 1.2;
+            letter-spacing: 0.5px;
+            display: inline-block;
+            animation: moveInOut 1.2s ease-in-out infinite alternate;
+        }
+
+        /* Keyframes for Moving Text Effect */
+        @keyframes moveInOut {
+            0% {
+                transform: scale(0.92);
+            }
+            100% {
+                transform: scale(1.08);
+            }
+        }
+
+        /* Telegram Icon Circle */
+        .tg-icon {
+            background-color: #ffffff;
+            color: #992600;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            flex-shrink: 0;
+        }
+
+        /* Divider Line */
+        .divider {
+            border-top: 1px dashed rgba(255, 255, 255, 0.15);
+            margin-bottom: 20px;
+        }
+
+        /* Disclaimer Text */
+        .disclaimer {
+            font-size: 10px;
+            color: #64748b;
+            line-height: 1.5;
+                    margin-bottom: 20px;
+        }
+
+        /* Footer Ads By */
+        .ads-by {
+            font-size: 13px;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .ads-by span {
+            color: #2563eb;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- Main Title -->
+        <h1 class="main-title">MANU BHAI ™</h1>
+
+        <!-- Yellow Highlight Tagline -->
+        <div class="yellow-banner">
+            Accurate analysis • Match Update • Right Pred!ction
+        </div>
+
+        <!-- Timer -->
+        <div class="timer-text">
+            FREE JOINING ENDS IN <span id="countdown">11s</span>
+        </div>
+
+        <!-- Animated Moving Button with One-Click Subscribe -->
+        <a href="javascript:void(0)" class="btn-container" onclick="triggerOneClickSubscribe()">
+            <div class="moving-text">
+                JOIN TELEGRAM FOR NEW<br>UPDATE
+            </div>
+            <div class="tg-icon">
+                <i class="fa-solid fa-paper-plane"></i>
+            </div>
+        </a>
+
+        <!-- Dotted Line Divider -->
+        <div class="divider"></div>
+
+        <!-- Disclaimer -->
+        <p class="disclaimer">
+            Disclaimer: This channel shares cricket updates, analysis, and general information for fans. It does not promote betting or gambling. No outcomes are guaranteed. Please verify independently and act responsibly.
+        </p>
+
+        <!-- Footer -->
+        <div class="ads-by">
+            Ads by <span><a href="https://t.me/+wiu9xt46z1QxZWQ1" target="_blank" style="color: inherit; text-decoration: underline;">Anurag Ads Agency</a></span>
+        </div>
     </div>
-    <span>Toss + Match + Session Sabse Pehle</span>
-  </div>
-  <div class="check-row">
-    <div class="check-box">
-      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="20 6 9 17 4 12"></polyline>
-      </svg>
-    </div>
-    <span>All T20, League & International Matches</span>
-  </div>
-  <div class="check-row">
-    <div class="check-box">
-      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="20 6 9 17 4 12"></polyline>
-      </svg>
-    </div>
-    <span>Abhi Join Karo Aur Live Proof Dekho!</span>
-  </div>
-</div>
 
-<!-- CTA Button -->
-<a href="https://t.me/+YOUR_TELEGRAM_INVITE_LINK" class="cta-button" onclick="handleJoin()">
-  <span class="tg-icon-circle">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="#ffffff">
-      <path d="M21.9 4.6c.2-.8-.5-1.5-1.3-1.2L2.8 10.3c-.8.3-.8 1.4 0 1.7l4.5 1.5 1.7 5.3c.2.7 1.1.9 1.6.4l2.5-2.4 4.8 3.5c.6.4 1.5.1 1.7-.7L21.9 4.6zM9.2 13.1l8.4-5.3-6.7 6.5-.3 3.2-1.4-4.4z"/>
-    </svg>
-  </span>
-  JOIN FREE TELEGRAM
-</a>
+    <script>
+        // Dynamic Countdown Timer
+        let timeLeft = 11;
+        const countdownEl = document.getElementById('countdown');
 
-<!-- Credit -->
-<div class="credit">Ads by Anurag Ads Agency</div>
+        const timer = setInterval(() => {
+            timeLeft--;
+            if (timeLeft <= 0) {
+                timeLeft = 11; // Reset back to 11s loop
+            }
+            countdownEl.innerText = timeLeft + 's';
+        }, 1000);
 
-<!-- Urgency Timer Card -->
-<div class="urgency-card">
-  <div class="urgency-top">
-    <div class="urgency-label">
-      <span>⏱️</span> Free Invite Closing In:
-    </div>
-    <div class="timer-pill" id="timerDisplay">00:28s</div>
-  </div>
-  <div class="urgency-bottom">
-    <div class="fast-text">
-      <span>⚡</span> Fast Joining Active
-    </div>
-    <div class="spots-text" id="spotsDisplay">Only 8 Free Spots Left!</div>
-  </div>
-</div>
+        // One-Click Subscribe Event Handler
+        function triggerOneClickSubscribe() {
+            // 1. Meta Pixel Event Fire (Track Subscribe & Lead)
+            if (typeof fbq !== 'undefined') {
+                fbq('track', 'Subscribe');
+                
+            }
 
-<!-- Disclaimer -->
-<p class="disclaimer">
-  Disclaimer: This channel is strictly for entertainment & sports analysis purposes only.
-</p>
+            // 2. Apne Telegram Link Par Immediate Redirect (Replace with your link)
+            window.location.href = "https://t.me/+YlHPwwKj6XEwOTJl";
+        }
+    </script>
+
+</body>
+</html>
